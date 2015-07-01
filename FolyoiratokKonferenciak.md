@@ -17,3 +17,7 @@ Elsevier folyóiratok
   * Cement and Concrete Research
   * Machine Vision and Applications
   * Journal of Structural Geology
+
+
+## Forrás-forrás:
+https://scholar.google.com/citations?view_op=top_venues&hl=en&vq=eng_computervisionpatternrecognition
