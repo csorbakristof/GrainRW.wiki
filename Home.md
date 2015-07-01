@@ -1,7 +1,9 @@
 Welcome to the GrainRW wiki!
 
-Konferenciák, folyóiratok (amit érdemes követni vagy írni oda)
 
+# [Konferenciák, folyóiratok](FolyoiratokKonferenciak)
+Amit érdemes követni vagy írni oda...
 
-Kulcsszavak, módszerek (amellett, hogy ezekből labelek lesznek)
+# [Kulcsszavak, módszerek](KulcsszavakEsModszerek)
+Amellett, hogy ezekből labelek lesznek...
 
