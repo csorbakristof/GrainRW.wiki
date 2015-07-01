@@ -9,3 +9,11 @@ Elsevier folyóiratok
   * Pattern Recognition: http://www.journals.elsevier.com/pattern-recognition/
   * PAMI
   * Computer Vision and Image Understanding, http://www.journals.elsevier.com/computer-vision-and-image-understanding
+
+
+## To check:
+  * Expert Systems with Applications
+  * International Journal of Geographical Information Science
+  * Cement and Concrete Research
+  * Machine Vision and Applications
+  * Journal of Structural Geology
