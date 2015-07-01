@@ -5,6 +5,7 @@ Amiket érdemes követni, vagy oda publikálni
 Elsevier folyóiratok
 
   * Computers & Geosciences, http://www.journals.elsevier.com/computers-and-geosciences
+    * Volume 81-82 átnézve
   * Image and Vision Computing, http://www.journals.elsevier.com/image-and-vision-computing
   * Pattern Recognition: http://www.journals.elsevier.com/pattern-recognition/
   * PAMI
