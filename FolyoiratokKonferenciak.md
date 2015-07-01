@@ -1,0 +1,11 @@
+# Folyóiratok és konferenciák
+
+Amiket érdemes követni, vagy oda publikálni
+
+Elsevier folyóiratok
+
+  * Computers & Geosciences, http://www.journals.elsevier.com/computers-and-geosciences
+  * Image and Vision Computing, http://www.journals.elsevier.com/image-and-vision-computing
+  * Pattern Recognition: http://www.journals.elsevier.com/pattern-recognition/
+  * PAMI
+  * Computer Vision and Image Understanding, http://www.journals.elsevier.com/computer-vision-and-image-understanding
