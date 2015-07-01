@@ -6,6 +6,7 @@ Elsevier folyóiratok
 
   * Computers & Geosciences, http://www.journals.elsevier.com/computers-and-geosciences
     * Volume 81-82 átnézve
+    * http://www.sciencedirect.com/science/journal/00983004/80
   * Image and Vision Computing, http://www.journals.elsevier.com/image-and-vision-computing
   * Pattern Recognition: http://www.journals.elsevier.com/pattern-recognition/
   * PAMI
